@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="demo"></p>
+    <script>
+      //localStorage.setItem("userId", 1243);
+      sessionStorage.setItem("userid", 1243);
+      //localStorage.clear();
+      //const uid = localStorage.getItem("userId");
+      sessionStorage.clear();
+      const uid = sessionStorage.getItem("userid");
+      document.getElementById("demo").innerHTML = `uid is ${uid}`;
+    </script>
+  </body>
+</html>
+//local storage and session storage

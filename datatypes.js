@@ -1,0 +1,18 @@
+var empid = 1001;
+console.log(typeof empid);
+var esalary = 45000.99;
+console.log(typeof esalary);
+var phno = 7893258449;
+console.log(typeof phno);
+let ename = "vasavi";
+console.log(typeof ename);
+var pemp = false;
+console.log(typeof pemp);
+var mbef;
+console.log(typeof mbef);
+var pf = null;
+console.log(typeof pf);
+var empdes = ["HR", "Developer", "Manager"];
+console.log(typeof empdes);
+var cinfo = { Cid: 3001, Cname: "vasu", caddress: "Guntur" };
+console.log(typeof cinfo);
